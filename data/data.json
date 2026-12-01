@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "blog_name": "核电站",
+      "title": "中医辩证法",
+      "published": "01 Dec 2026",
+      "link": "https://hwv430.blogspot.com/2026/12/blog-post_01.html",
+      "avatar": "https://hwv430.blogspot.com/favicon.ico"
+    },
+    {
       "blog_name": "心的道理",
       "title": "论精致主义",
       "published": "30 Nov 2026",
@@ -15,18 +22,18 @@
       "avatar": "https://oba.by/wp-content/uploads/2026/01/uugai.com-166111691272754-100x100.png"
     },
     {
-      "blog_name": "核电站",
-      "title": "生不生是自己的事情，但别把戾气当清醒",
-      "published": "29 Nov 2026",
-      "link": "https://hwv430.blogspot.com/2026/11/blog-post_540.html",
-      "avatar": "https://cn.gravatar.com/avatar"
-    },
-    {
       "blog_name": "阮一峰的网络日志",
       "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
       "published": "27 Nov 2026",
       "link": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
       "avatar": "https://cn.gravatar.com/avatar"
+    },
+    {
+      "blog_name": "土木坛子",
+      "title": "我为什么添加了giscus评论功能",
+      "published": "26 Nov 2026",
+      "link": "https://tumutanzi.com/archives/17661/",
+      "avatar": "https://tumutanzi.com/favicon.ico"
     },
     {
       "blog_name": "Ouroboros",
@@ -169,5 +176,5 @@
       "avatar": "https://blog.fooleap.org/favicon.ico"
     }
   ],
-  "updated": "2026年11月30日 15:00:34"
+  "updated": "2026年12月01日 05:42:48"
 }
