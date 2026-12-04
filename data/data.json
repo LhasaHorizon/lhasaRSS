@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "blog_name": "核电站",
+      "title": "20个社会潜规则",
+      "published": "04 Dec 2026",
+      "link": "https://hwv430.blogspot.com/2026/12/20.html",
+      "avatar": "https://cn.gravatar.com/avatar"
+    },
+    {
       "blog_name": "唐巧的博客",
       "title": "深度思考的框架",
       "published": "04 Dec 2026",
@@ -20,13 +27,6 @@
       "published": "03 Dec 2026",
       "link": "https://oba.by/post/2571/",
       "avatar": "https://oba.by/wp-content/uploads/2026/01/uugai.com-166111691272754-100x100.png"
-    },
-    {
-      "blog_name": "核电站",
-      "title": "打工多社交，老板少社交",
-      "published": "03 Dec 2026",
-      "link": "https://hwv430.blogspot.com/2026/12/blog-post_03.html",
-      "avatar": "https://cn.gravatar.com/avatar"
     },
     {
       "blog_name": "子夜松声",
@@ -176,5 +176,5 @@
       "avatar": "https://blog.fooleap.org/favicon.ico"
     }
   ],
-  "updated": "2026年12月04日 13:40:20"
+  "updated": "2026年12月04日 21:52:31"
 }
