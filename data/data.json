@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "blog_name": "阮一峰的网络日志",
+      "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+      "published": "04 Dec 2026",
+      "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+      "avatar": "https://cn.gravatar.com/avatar"
+    },
+    {
+      "blog_name": "obaby 𝐢‍𝐧⃝ void",
+      "title": "PicView图览 跨平台图片查看工具  — 造轮子系列（2）",
+      "published": "03 Dec 2026",
+      "link": "https://oba.by/post/2571/",
+      "avatar": "https://oba.by/wp-content/uploads/2026/01/uugai.com-166111691272754-100x100.png"
+    },
+    {
+      "blog_name": "核电站",
+      "title": "打工多社交，老板少社交",
+      "published": "03 Dec 2026",
+      "link": "https://hwv430.blogspot.com/2026/12/blog-post_03.html",
+      "avatar": "https://cn.gravatar.com/avatar"
+    },
+    {
       "blog_name": "子夜松声",
       "title": "松声｜廿六年·十一月末·岁寒近",
       "published": "02 Dec 2026",
@@ -8,24 +29,10 @@
       "avatar": "https://img.xyzbz.cn/i/2026/02/22/699aab573ab41.png"
     },
     {
-      "blog_name": "核电站",
-      "title": "谨言慎行：全民监管时代已经到来",
-      "published": "02 Dec 2026",
-      "link": "https://hwv430.blogspot.com/2026/12/blog-post_884.html",
-      "avatar": "https://hwv430.blogspot.com/favicon.ico"
-    },
-    {
-      "blog_name": "obaby 𝐢‍𝐧⃝ void",
-      "title": "PicPress 轻压 本地图片压缩工具 — 造轮子系列",
-      "published": "01 Dec 2026",
-      "link": "https://oba.by/post/2557/",
-      "avatar": "https://oba.by/wp-content/uploads/2026/01/uugai.com-166111691272754-100x100.png"
-    },
-    {
       "blog_name": "土木坛子",
-      "title": "AI应该让自己更幸福",
-      "published": "30 Nov 2026",
-      "link": "https://tumutanzi.com/archives/17662/",
+      "title": "10条用好AI的简明实战经验技巧",
+      "published": "02 Dec 2026",
+      "link": "https://tumutanzi.com/archives/17663/",
       "avatar": "https://tumutanzi.com/favicon.ico"
     },
     {
@@ -34,13 +41,6 @@
       "published": "30 Nov 2026",
       "link": "https://stephenleng.com/cn/jing-zhi-zhu-yi/",
       "avatar": "https://stephenleng.com/cn/wp-content/uploads/sites/2/2025/01/lake-boat-icon-1-150x150.jpg"
-    },
-    {
-      "blog_name": "阮一峰的网络日志",
-      "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
-      "published": "27 Nov 2026",
-      "link": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
-      "avatar": "https://cn.gravatar.com/avatar"
     },
     {
       "blog_name": "Ouroboros",
@@ -176,5 +176,5 @@
       "avatar": "https://blog.fooleap.org/favicon.ico"
     }
   ],
-  "updated": "2026年12月03日 00:02:10"
+  "updated": "2026年12月04日 01:50:13"
 }
