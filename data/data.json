@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "blog_name": "我们叁",
+      "title": "奇怪的梦",
+      "published": "06 Dec 2026",
+      "link": "https://ihaihe.cn/3743.htm",
+      "avatar": "https://ihaihe.cn/wp-content/uploads/2025/03/cropped-favicon-32x32.png"
+    },
+    {
       "blog_name": "运维咖啡吧",
       "title": "向云端｜西南自驾16 - 曲靖",
       "published": "06 Dec 2026",
@@ -12,7 +19,7 @@
       "title": "有价值的人才会受欢迎，而不是高成本受欢迎",
       "published": "06 Dec 2026",
       "link": "https://hwv430.blogspot.com/2026/12/blog-post_352.html",
-      "avatar": "https://cn.gravatar.com/avatar"
+      "avatar": "https://hwv430.blogspot.com/favicon.ico"
     },
     {
       "blog_name": "土木坛子",
@@ -106,13 +113,6 @@
       "avatar": "https://www.laruence.com/logo.jpg"
     },
     {
-      "blog_name": "我们叁",
-      "title": "真与假",
-      "published": "28 Oct 2026",
-      "link": "https://ihaihe.cn/3730.htm",
-      "avatar": "https://ihaihe.cn/wp-content/uploads/2025/03/cropped-favicon-32x32.png"
-    },
-    {
       "blog_name": "落园",
       "title": "“你很贝叶斯”的活人感",
       "published": "25 Oct 2026",
@@ -176,5 +176,5 @@
       "avatar": "https://blog.fooleap.org/favicon.ico"
     }
   ],
-  "updated": "2026年12月06日 12:59:23"
+  "updated": "2026年12月06日 21:12:43"
 }
