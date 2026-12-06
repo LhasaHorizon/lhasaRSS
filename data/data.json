@@ -1,11 +1,25 @@
 {
   "items": [
     {
+      "blog_name": "运维咖啡吧",
+      "title": "向云端｜西南自驾16 - 曲靖",
+      "published": "06 Dec 2026",
+      "link": "https://blog.ops-coffee.com/r/2026-southwest-road-trip-16-qujing.html",
+      "avatar": "https://blog.ops-coffee.com/favicon.ico"
+    },
+    {
       "blog_name": "核电站",
-      "title": "怎么让挑事的小人陷入自证陷阱",
-      "published": "05 Dec 2026",
-      "link": "https://hwv430.blogspot.com/2026/12/blog-post_380.html",
+      "title": "有价值的人才会受欢迎，而不是高成本受欢迎",
+      "published": "06 Dec 2026",
+      "link": "https://hwv430.blogspot.com/2026/12/blog-post_352.html",
       "avatar": "https://cn.gravatar.com/avatar"
+    },
+    {
+      "blog_name": "土木坛子",
+      "title": "相信人类的智慧和韧性",
+      "published": "05 Dec 2026",
+      "link": "https://tumutanzi.com/archives/17664/",
+      "avatar": "https://tumutanzi.com/favicon.ico"
     },
     {
       "blog_name": "唐巧的博客",
@@ -33,14 +47,7 @@
       "title": "松声｜廿六年·十一月末·岁寒近",
       "published": "02 Dec 2026",
       "link": "https://xyzbz.cn/archives/1599/",
-      "avatar": "https://img.xyzbz.cn/i/2026/12/05/6b13ab5fa7ea6.png"
-    },
-    {
-      "blog_name": "土木坛子",
-      "title": "10条用好AI的简明实战经验技巧",
-      "published": "02 Dec 2026",
-      "link": "https://tumutanzi.com/archives/17663/",
-      "avatar": "https://tumutanzi.com/favicon.ico"
+      "avatar": "https://img.xyzbz.cn/i/2026/12/06/6b1503c15c2b4.png"
     },
     {
       "blog_name": "心的道理",
@@ -76,13 +83,6 @@
       "published": "22 Nov 2026",
       "link": "https://1900.live/295-xiao-xue/",
       "avatar": "https://1900.live/logo.svg"
-    },
-    {
-      "blog_name": "运维咖啡吧",
-      "title": "向云端｜西南自驾15 - 盘县",
-      "published": "22 Nov 2026",
-      "link": "https://blog.ops-coffee.com/r/2026-southwest-road-trip-15-panxian.html",
-      "avatar": "https://blog.ops-coffee.com/favicon.ico"
     },
     {
       "blog_name": "云风的 BLOG",
@@ -176,5 +176,5 @@
       "avatar": "https://blog.fooleap.org/favicon.ico"
     }
   ],
-  "updated": "2026年12月06日 03:03:04"
+  "updated": "2026年12月06日 12:59:23"
 }
