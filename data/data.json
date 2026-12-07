@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "blog_name": "obaby 𝐢‍𝐧⃝ void",
+      "title": "美梦",
+      "published": "07 Dec 2026",
+      "link": "https://oba.by/post/2587/",
+      "avatar": "https://oba.by/wp-content/uploads/2026/01/uugai.com-166111691272754-100x100.png"
+    },
+    {
       "blog_name": "我们叁",
       "title": "奇怪的梦",
       "published": "06 Dec 2026",
@@ -19,7 +26,7 @@
       "title": "有价值的人才会受欢迎，而不是高成本受欢迎",
       "published": "06 Dec 2026",
       "link": "https://hwv430.blogspot.com/2026/12/blog-post_352.html",
-      "avatar": "https://hwv430.blogspot.com/favicon.ico"
+      "avatar": "https://cn.gravatar.com/avatar"
     },
     {
       "blog_name": "土木坛子",
@@ -41,13 +48,6 @@
       "published": "04 Dec 2026",
       "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
       "avatar": "https://cn.gravatar.com/avatar"
-    },
-    {
-      "blog_name": "obaby 𝐢‍𝐧⃝ void",
-      "title": "PicView图览 跨平台图片查看工具  — 造轮子系列（2）",
-      "published": "03 Dec 2026",
-      "link": "https://oba.by/post/2571/",
-      "avatar": "https://oba.by/wp-content/uploads/2026/01/uugai.com-166111691272754-100x100.png"
     },
     {
       "blog_name": "子夜松声",
@@ -176,5 +176,5 @@
       "avatar": "https://blog.fooleap.org/favicon.ico"
     }
   ],
-  "updated": "2026年12月06日 21:12:43"
+  "updated": "2026年12月07日 03:05:20"
 }
