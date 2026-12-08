@@ -2,10 +2,24 @@
   "items": [
     {
       "blog_name": "核电站",
-      "title": "社会从不讲规矩，只讲分寸和底牌",
+      "title": "当下少强求",
       "published": "08 Dec 2026",
-      "link": "https://hwv430.blogspot.com/2026/12/blog-post_74.html",
-      "avatar": "https://cn.gravatar.com/avatar"
+      "link": "https://hwv430.blogspot.com/2026/12/blog-post_477.html",
+      "avatar": "https://hwv430.blogspot.com/favicon.ico"
+    },
+    {
+      "blog_name": "云风的 BLOG",
+      "title": "利用本地模型校对错别字",
+      "published": "08 Dec 2026",
+      "link": "https://blog.codingnow.com/2026/12/post.html",
+      "avatar": "https://blog.codingnow.com/favicon.ico"
+    },
+    {
+      "blog_name": "土木坛子",
+      "title": "信息噪音",
+      "published": "07 Dec 2026",
+      "link": "https://tumutanzi.com/archives/17665/",
+      "avatar": "https://tumutanzi.com/favicon.ico"
     },
     {
       "blog_name": "张洪Heo",
@@ -34,13 +48,6 @@
       "published": "06 Dec 2026",
       "link": "https://blog.ops-coffee.com/r/2026-southwest-road-trip-16-qujing.html",
       "avatar": "https://blog.ops-coffee.com/favicon.ico"
-    },
-    {
-      "blog_name": "土木坛子",
-      "title": "相信人类的智慧和韧性",
-      "published": "05 Dec 2026",
-      "link": "https://tumutanzi.com/archives/17664/",
-      "avatar": "https://tumutanzi.com/favicon.ico"
     },
     {
       "blog_name": "唐巧的博客",
@@ -97,13 +104,6 @@
       "published": "22 Nov 2026",
       "link": "https://1900.live/295-xiao-xue/",
       "avatar": "https://1900.live/logo.svg"
-    },
-    {
-      "blog_name": "云风的 BLOG",
-      "title": "碎碎念",
-      "published": "20 Nov 2026",
-      "link": "https://blog.codingnow.com/2026/11/random_notes.html",
-      "avatar": "https://blog.codingnow.com/favicon.ico"
     },
     {
       "blog_name": "风雪之隅",
@@ -176,5 +176,5 @@
       "avatar": "https://blog.fooleap.org/favicon.ico"
     }
   ],
-  "updated": "2026年12月08日 04:03:42"
+  "updated": "2026年12月08日 16:21:21"
 }
