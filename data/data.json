@@ -2,24 +2,31 @@
   "items": [
     {
       "blog_name": "核电站",
-      "title": "职场里，你得有点心眼子",
+      "title": "离职当天，这4份证明+1件事务必带走",
+      "published": "11 Dec 2026",
+      "link": "https://hwv430.blogspot.com/2026/12/41.html",
+      "avatar": "https://hwv430.blogspot.com/favicon.ico"
+    },
+    {
+      "blog_name": "张洪Heo",
+      "title": "云玩加上手：免费的远程控制软件，网页也能直接控电脑",
+      "published": "11 Dec 2026",
+      "link": "https://blog.zhheo.com/p/91j83tb2.html",
+      "avatar": "https://p.zhheo.com/70UxC320590881724049185405.png!cover"
+    },
+    {
+      "blog_name": "阮一峰的网络日志",
+      "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
       "published": "10 Dec 2026",
-      "link": "https://hwv430.blogspot.com/2026/12/blog-post_49.html",
+      "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
       "avatar": "https://cn.gravatar.com/avatar"
     },
     {
       "blog_name": "土木坛子",
       "title": "过去师生关系是道德关系，如今是法律关系",
-      "published": "09 Dec 2026",
+      "published": "10 Dec 2026",
       "link": "https://tumutanzi.com/archives/17667/",
       "avatar": "https://tumutanzi.com/favicon.ico"
-    },
-    {
-      "blog_name": "张洪Heo",
-      "title": "在Mac上使用Drawthings和SeedVR2模型实现免费的图片放大",
-      "published": "09 Dec 2026",
-      "link": "https://blog.zhheo.com/p/z9ar8vxs.html",
-      "avatar": "https://p.zhheo.com/70UxC320590881724049185405.png!cover"
     },
     {
       "blog_name": "obaby 𝐢‍𝐧⃝ void",
@@ -62,13 +69,6 @@
       "published": "04 Dec 2026",
       "link": "https://blog.devtang.com/2026/12/04/deep-thinking-steps/",
       "avatar": "https://blog.devtang.com/assets/favicon.ico"
-    },
-    {
-      "blog_name": "阮一峰的网络日志",
-      "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
-      "published": "04 Dec 2026",
-      "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
-      "avatar": "https://cn.gravatar.com/avatar"
     },
     {
       "blog_name": "子夜松声",
@@ -176,5 +176,5 @@
       "avatar": "https://blog.fooleap.org/favicon.ico"
     }
   ],
-  "updated": "2026年12月10日 23:49:40"
+  "updated": "2026年12月11日 14:11:28"
 }
