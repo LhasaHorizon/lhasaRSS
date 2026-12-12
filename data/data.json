@@ -2,10 +2,17 @@
   "items": [
     {
       "blog_name": "核电站",
-      "title": "当前怎么找一份好工作",
+      "title": "AI时代，你连鸡娃都不知道怎么鸡",
       "published": "12 Dec 2026",
-      "link": "https://hwv430.blogspot.com/2026/12/blog-post_572.html",
-      "avatar": "https://hwv430.blogspot.com/favicon.ico"
+      "link": "https://hwv430.blogspot.com/2026/12/ai.html",
+      "avatar": "https://cn.gravatar.com/avatar"
+    },
+    {
+      "blog_name": "唐巧的博客",
+      "title": "生命的选择 - 读《遥远的救世主》",
+      "published": "12 Dec 2026",
+      "link": "https://blog.devtang.com/2026/12/12/life-choice-distant-savior/",
+      "avatar": "https://blog.devtang.com/assets/favicon.ico"
     },
     {
       "blog_name": "张洪Heo",
@@ -62,13 +69,6 @@
       "published": "06 Dec 2026",
       "link": "https://blog.ops-coffee.com/r/2026-southwest-road-trip-16-qujing.html",
       "avatar": "https://blog.ops-coffee.com/favicon.ico"
-    },
-    {
-      "blog_name": "唐巧的博客",
-      "title": "深度思考的框架",
-      "published": "04 Dec 2026",
-      "link": "https://blog.devtang.com/2026/12/04/deep-thinking-steps/",
-      "avatar": "https://blog.devtang.com/assets/favicon.ico"
     },
     {
       "blog_name": "子夜松声",
@@ -176,5 +176,5 @@
       "avatar": "https://blog.fooleap.org/favicon.ico"
     }
   ],
-  "updated": "2026年12月12日 07:27:27"
+  "updated": "2026年12月12日 23:48:26"
 }
