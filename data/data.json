@@ -1,11 +1,18 @@
 {
   "items": [
     {
+      "blog_name": "土木坛子",
+      "title": "《超越百岁-长寿的科学与艺术》阅读笔记",
+      "published": "12 Dec 2026",
+      "link": "https://tumutanzi.com/archives/17668/",
+      "avatar": "https://tumutanzi.com/favicon.ico"
+    },
+    {
       "blog_name": "核电站",
       "title": "AI时代，你连鸡娃都不知道怎么鸡",
       "published": "12 Dec 2026",
       "link": "https://hwv430.blogspot.com/2026/12/ai.html",
-      "avatar": "https://cn.gravatar.com/avatar"
+      "avatar": "https://hwv430.blogspot.com/favicon.ico"
     },
     {
       "blog_name": "唐巧的博客",
@@ -27,13 +34,6 @@
       "published": "10 Dec 2026",
       "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
       "avatar": "https://cn.gravatar.com/avatar"
-    },
-    {
-      "blog_name": "土木坛子",
-      "title": "过去师生关系是道德关系，如今是法律关系",
-      "published": "10 Dec 2026",
-      "link": "https://tumutanzi.com/archives/17667/",
-      "avatar": "https://tumutanzi.com/favicon.ico"
     },
     {
       "blog_name": "obaby 𝐢‍𝐧⃝ void",
@@ -176,5 +176,5 @@
       "avatar": "https://blog.fooleap.org/favicon.ico"
     }
   ],
-  "updated": "2026年12月12日 23:48:26"
+  "updated": "2026年12月13日 12:21:41"
 }
