@@ -1,11 +1,32 @@
 {
   "items": [
     {
-      "blog_name": "核电站",
-      "title": "商业基因论",
+      "blog_name": "张洪Heo",
+      "title": "眩晕瘫坐，GPT6.3 Astra 大人建模能力太猛了，一句话许愿式编程吓哭了",
       "published": "14 Dec 2026",
-      "link": "https://hwv430.blogspot.com/2026/12/blog-post_14.html",
+      "link": "https://blog.zhheo.com/p/jwcgv1yh.html",
+      "avatar": "https://p.zhheo.com/70UxC320590881724049185405.png!cover"
+    },
+    {
+      "blog_name": "核电站",
+      "title": "越有钱的人“戾气”越重",
+      "published": "14 Dec 2026",
+      "link": "https://hwv430.blogspot.com/2026/12/blog-post_791.html",
       "avatar": "https://hwv430.blogspot.com/favicon.ico"
+    },
+    {
+      "blog_name": "obaby 𝐢‍𝐧⃝ void",
+      "title": "告别",
+      "published": "14 Dec 2026",
+      "link": "https://oba.by/post/2617/",
+      "avatar": "https://cn.gravatar.com/avatar"
+    },
+    {
+      "blog_name": "土木坛子",
+      "title": "香港转数快银联二维码扫码支付功能试用",
+      "published": "13 Dec 2026",
+      "link": "https://tumutanzi.com/archives/17669/",
+      "avatar": "https://tumutanzi.com/favicon.ico"
     },
     {
       "blog_name": "我们叁",
@@ -15,13 +36,6 @@
       "avatar": "https://ihaihe.cn/wp-content/uploads/2025/03/cropped-favicon-32x32.png"
     },
     {
-      "blog_name": "土木坛子",
-      "title": "《超越百岁-长寿的科学与艺术》阅读笔记",
-      "published": "12 Dec 2026",
-      "link": "https://tumutanzi.com/archives/17668/",
-      "avatar": "https://tumutanzi.com/favicon.ico"
-    },
-    {
       "blog_name": "唐巧的博客",
       "title": "生命的选择 - 读《遥远的救世主》",
       "published": "12 Dec 2026",
@@ -29,25 +43,11 @@
       "avatar": "https://blog.devtang.com/assets/favicon.ico"
     },
     {
-      "blog_name": "张洪Heo",
-      "title": "从 ZeroTier 换到 Tailscale：延迟从 880ms 降到 19ms",
-      "published": "11 Dec 2026",
-      "link": "https://blog.zhheo.com/p/u8je6eib.html",
-      "avatar": "https://p.zhheo.com/70UxC320590881724049185405.png!cover"
-    },
-    {
       "blog_name": "阮一峰的网络日志",
       "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
       "published": "10 Dec 2026",
       "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
       "avatar": "https://cn.gravatar.com/avatar"
-    },
-    {
-      "blog_name": "obaby 𝐢‍𝐧⃝ void",
-      "title": "疯魔",
-      "published": "09 Dec 2026",
-      "link": "https://oba.by/post/2599/",
-      "avatar": "https://oba.by/wp-content/uploads/2026/01/uugai.com-166111691272754-100x100.png"
     },
     {
       "blog_name": "云风的 BLOG",
@@ -176,5 +176,5 @@
       "avatar": "https://blog.fooleap.org/favicon.ico"
     }
   ],
-  "updated": "2026年12月14日 04:12:09"
+  "updated": "2026年12月14日 22:03:44"
 }
