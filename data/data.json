@@ -1,18 +1,25 @@
 {
   "items": [
     {
+      "blog_name": "核电站",
+      "title": "商业基因论",
+      "published": "14 Dec 2026",
+      "link": "https://hwv430.blogspot.com/2026/12/blog-post_14.html",
+      "avatar": "https://hwv430.blogspot.com/favicon.ico"
+    },
+    {
+      "blog_name": "我们叁",
+      "title": "12月周记一",
+      "published": "13 Dec 2026",
+      "link": "https://ihaihe.cn/2026/12/13/3756.htm",
+      "avatar": "https://ihaihe.cn/wp-content/uploads/2025/03/cropped-favicon-32x32.png"
+    },
+    {
       "blog_name": "土木坛子",
       "title": "《超越百岁-长寿的科学与艺术》阅读笔记",
       "published": "12 Dec 2026",
       "link": "https://tumutanzi.com/archives/17668/",
       "avatar": "https://tumutanzi.com/favicon.ico"
-    },
-    {
-      "blog_name": "核电站",
-      "title": "AI时代，你连鸡娃都不知道怎么鸡",
-      "published": "12 Dec 2026",
-      "link": "https://hwv430.blogspot.com/2026/12/ai.html",
-      "avatar": "https://hwv430.blogspot.com/favicon.ico"
     },
     {
       "blog_name": "唐巧的博客",
@@ -55,13 +62,6 @@
       "published": "07 Dec 2026",
       "link": "https://1900.live/296-da-xue/",
       "avatar": "https://1900.live/logo.svg"
-    },
-    {
-      "blog_name": "我们叁",
-      "title": "奇怪的梦",
-      "published": "06 Dec 2026",
-      "link": "https://ihaihe.cn/3743.htm",
-      "avatar": "https://ihaihe.cn/wp-content/uploads/2025/03/cropped-favicon-32x32.png"
     },
     {
       "blog_name": "运维咖啡吧",
@@ -176,5 +176,5 @@
       "avatar": "https://blog.fooleap.org/favicon.ico"
     }
   ],
-  "updated": "2026年12月13日 12:21:41"
+  "updated": "2026年12月14日 04:12:09"
 }
