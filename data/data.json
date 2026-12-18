@@ -2,10 +2,17 @@
   "items": [
     {
       "blog_name": "核电站",
-      "title": "西医养生攻略",
-      "published": "17 Dec 2026",
-      "link": "https://hwv430.blogspot.com/2026/12/blog-post_327.html",
+      "title": "抑郁、交配与浩然正气——都是一回事",
+      "published": "18 Dec 2026",
+      "link": "https://hwv430.blogspot.com/2026/12/blog-post_18.html",
       "avatar": "https://hwv430.blogspot.com/favicon.ico"
+    },
+    {
+      "blog_name": "阮一峰的网络日志",
+      "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
+      "published": "18 Dec 2026",
+      "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+      "avatar": "https://cn.gravatar.com/avatar"
     },
     {
       "blog_name": "张洪Heo",
@@ -29,6 +36,13 @@
       "avatar": "https://tumutanzi.com/favicon.ico"
     },
     {
+      "blog_name": "子夜松声",
+      "title": "松声｜廿六年·十二月中·初雪到",
+      "published": "15 Dec 2026",
+      "link": "https://xyzbz.cn/archives/1605/",
+      "avatar": "https://img.xyzbz.cn/i/2026/12/06/6b1503c15c2b4.png"
+    },
+    {
       "blog_name": "obaby 𝐢‍𝐧⃝ void",
       "title": "PicView图览 跨平台图片查看工具[0.3.1] — 造轮子系列（3）",
       "published": "15 Dec 2026",
@@ -48,13 +62,6 @@
       "published": "12 Dec 2026",
       "link": "https://blog.devtang.com/2026/12/12/life-choice-distant-savior/",
       "avatar": "https://blog.devtang.com/assets/favicon.ico"
-    },
-    {
-      "blog_name": "阮一峰的网络日志",
-      "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
-      "published": "10 Dec 2026",
-      "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
-      "avatar": "https://cn.gravatar.com/avatar"
     },
     {
       "blog_name": "云风的 BLOG",
@@ -160,7 +167,14 @@
       "published": "22 Feb 2026",
       "link": "https://lingxiankong.github.io/2026-02-22-summary.html",
       "avatar": "https://lingxiankong.github.io/assets/image/favicon.ico"
+    },
+    {
+      "blog_name": "Fooleap's Blog",
+      "title": "渴望理想",
+      "published": "14 Aug 2020",
+      "link": "https://blog.fooleap.org/longing-for-ideals.html",
+      "avatar": "https://blog.fooleap.org/favicon.ico"
     }
   ],
-  "updated": "2026年12月17日 23:26:21"
+  "updated": "2026年12月18日 04:33:31"
 }
