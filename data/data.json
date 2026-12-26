@@ -22,13 +22,6 @@
       "avatar": "https://1900.live/logo.svg"
     },
     {
-      "blog_name": "张洪Heo",
-      "title": "米家伺服扫振电动牙刷Pro上手：以前刷牙还要转一转，现在连转都不用了",
-      "published": "25 Dec 2026",
-      "link": "https://blog.zhheo.com/p/7dyp842p.html",
-      "avatar": "https://p.zhheo.com/70UxC320590881724049185405.png!cover"
-    },
-    {
       "blog_name": "obaby 𝐢‍𝐧⃝ void",
       "title": "师说",
       "published": "25 Dec 2026",
@@ -55,6 +48,13 @@
       "published": "24 Dec 2026",
       "link": "https://hwv430.blogspot.com/2026/12/blog-post_195.html",
       "avatar": "https://cn.gravatar.com/avatar"
+    },
+    {
+      "blog_name": "扯氮集",
+      "title": "你讨厌AI味的文章吗？为什么？",
+      "published": "24 Dec 2026",
+      "link": "http://weiwuhui.com/11144.html",
+      "avatar": "http://weiwuhui.com/wp-content/uploads/2020/04/cropped-截屏2020-04-05-下午8.38.09-32x32.png"
     },
     {
       "blog_name": "我们叁",
@@ -113,13 +113,6 @@
       "avatar": "https://i0.wp.com/wangpei.net/wp-content/uploads/2019/06/cropped-wangpei-avatar-120x120-1.jpg?fit=32%2C32\u0026ssl=1"
     },
     {
-      "blog_name": "青山小站",
-      "title": "丙午年中秋北京野生动物园半日速通记",
-      "published": "06 Oct 2026",
-      "link": "https://blog.yanqingshan.com/246.html",
-      "avatar": "https://blog.yanqingshan.com/favicon.ico"
-    },
-    {
       "blog_name": "Homepage on Yihui Xie | 谢益辉",
       "title": "Three New Debugging Aids in knitr",
       "published": "21 Sep 2026",
@@ -162,5 +155,5 @@
       "avatar": "https://blog.fooleap.org/favicon.ico"
     }
   ],
-  "updated": "2026年12月26日 05:06:09"
+  "updated": "2026年12月26日 12:39:22"
 }
