@@ -15,6 +15,13 @@
       "avatar": "https://tumutanzi.com/favicon.ico"
     },
     {
+      "blog_name": "扯氮集",
+      "title": "毁书这件事有多可怕？",
+      "published": "25 Dec 2026",
+      "link": "http://weiwuhui.com/11147.html",
+      "avatar": "http://weiwuhui.com/wp-content/uploads/2020/04/cropped-截屏2020-04-05-下午8.38.09-32x32.png"
+    },
+    {
       "blog_name": "只是玩玩",
       "title": "记忆锚点",
       "published": "25 Dec 2026",
@@ -54,14 +61,7 @@
       "title": "老实人经济学",
       "published": "24 Dec 2026",
       "link": "https://hwv430.blogspot.com/2026/12/blog-post_195.html",
-      "avatar": "https://cn.gravatar.com/avatar"
-    },
-    {
-      "blog_name": "扯氮集",
-      "title": "你讨厌AI味的文章吗？为什么？",
-      "published": "24 Dec 2026",
-      "link": "http://weiwuhui.com/11144.html",
-      "avatar": "http://weiwuhui.com/wp-content/uploads/2020/04/cropped-截屏2020-04-05-下午8.38.09-32x32.png"
+      "avatar": "https://hwv430.blogspot.com/favicon.ico"
     },
     {
       "blog_name": "我们叁",
@@ -169,5 +169,5 @@
       "avatar": "https://blog.fooleap.org/favicon.ico"
     }
   ],
-  "updated": "2026年12月26日 21:37:03"
+  "updated": "2026年12月27日 01:16:33"
 }
