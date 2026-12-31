@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "blog_name": "子夜松声",
+      "title": "松声｜廿六年·十二月末·一年末",
+      "published": "30 Dec 2026",
+      "link": "https://xyzbz.cn/archives/1614/",
+      "avatar": "https://img.xyzbz.cn/i/2026/12/06/6b1503c15c2b4.png"
+    },
+    {
       "blog_name": "核电站",
       "title": "黑奴贸易都是欧洲人的错？",
       "published": "30 Dec 2026",
@@ -76,13 +83,6 @@
       "published": "22 Dec 2026",
       "link": "https://ihaihe.cn/3773.htm",
       "avatar": "https://ihaihe.cn/wp-content/uploads/2025/03/cropped-favicon-32x32.png"
-    },
-    {
-      "blog_name": "子夜松声",
-      "title": "松声｜廿六年·十二月中·初雪到",
-      "published": "15 Dec 2026",
-      "link": "https://xyzbz.cn/archives/1605/",
-      "avatar": "https://img.xyzbz.cn/i/2026/12/06/6b1503c15c2b4.png"
     },
     {
       "blog_name": "唐巧的博客",
@@ -162,5 +162,5 @@
       "avatar": "https://blog.fooleap.org/favicon.ico"
     }
   ],
-  "updated": "2026年12月30日 21:53:46"
+  "updated": "2026年12月31日 02:17:17"
 }
