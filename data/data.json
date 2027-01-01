@@ -1,11 +1,25 @@
 {
   "items": [
     {
+      "blog_name": "核电站",
+      "title": "自我客体化",
+      "published": "31 Dec 2026",
+      "link": "https://hwv430.blogspot.com/2027/01/blog-post.html",
+      "avatar": "https://cn.gravatar.com/avatar"
+    },
+    {
       "blog_name": "obaby 𝐢‍𝐧⃝ void",
       "title": "2027，希望每个人都能被温柔对待！",
       "published": "31 Dec 2026",
       "link": "https://oba.by/post/2811/",
       "avatar": "https://oba.by/wp-content/uploads/2026/01/uugai.com-166111691272754-100x100.png"
+    },
+    {
+      "blog_name": "扯氮集",
+      "title": "不要让AI替你干活 而是和它一起干活",
+      "published": "31 Dec 2026",
+      "link": "http://weiwuhui.com/11151.html",
+      "avatar": "http://weiwuhui.com/wp-content/uploads/2020/04/cropped-截屏2020-04-05-下午8.38.09-32x32.png"
     },
     {
       "blog_name": "Homepage on Miao Yu | 于淼",
@@ -22,25 +36,11 @@
       "avatar": "https://img.xyzbz.cn/i/2026/12/06/6b1503c15c2b4.png"
     },
     {
-      "blog_name": "核电站",
-      "title": "黑奴贸易都是欧洲人的错？",
-      "published": "30 Dec 2026",
-      "link": "https://hwv430.blogspot.com/2026/12/blog-post_603.html",
-      "avatar": "https://hwv430.blogspot.com/favicon.ico"
-    },
-    {
       "blog_name": "青山小站",
       "title": "2026年12月碎碎念",
       "published": "28 Dec 2026",
       "link": "https://blog.yanqingshan.com/247.html",
       "avatar": "https://blog.yanqingshan.com/favicon.ico"
-    },
-    {
-      "blog_name": "扯氮集",
-      "title": "我从来没看完过罗振宇的跨年演讲",
-      "published": "28 Dec 2026",
-      "link": "http://weiwuhui.com/11149.html",
-      "avatar": "http://weiwuhui.com/wp-content/uploads/2020/04/cropped-截屏2020-04-05-下午8.38.09-32x32.png"
     },
     {
       "blog_name": "云风的 BLOG",
@@ -162,5 +162,5 @@
       "avatar": "https://blog.fooleap.org/favicon.ico"
     }
   ],
-  "updated": "2026年12月31日 18:29:49"
+  "updated": "2027年01月01日 00:06:19"
 }
