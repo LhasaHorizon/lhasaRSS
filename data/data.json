@@ -1,11 +1,25 @@
 {
   "items": [
     {
+      "blog_name": "只是玩玩",
+      "title": "2026回望",
+      "published": "01 Jan 2027",
+      "link": "https://1900.live/2026-huiwang/",
+      "avatar": "https://1900.live/logo.svg"
+    },
+    {
       "blog_name": "核电站",
       "title": "为什么人要仪式感",
       "published": "01 Jan 2027",
       "link": "https://hwv430.blogspot.com/2027/01/blog-post_01.html",
-      "avatar": "https://hwv430.blogspot.com/favicon.ico"
+      "avatar": "https://cn.gravatar.com/avatar"
+    },
+    {
+      "blog_name": "唐巧的博客",
+      "title": "2026 年个人总结",
+      "published": "01 Jan 2027",
+      "link": "https://blog.devtang.com/2027/01/01/2026-summary/",
+      "avatar": "https://blog.devtang.com/assets/favicon.ico"
     },
     {
       "blog_name": "Homepage on Miao Yu | 于淼",
@@ -36,6 +50,13 @@
       "avatar": "https://img.xyzbz.cn/i/2026/12/06/6b1503c15c2b4.png"
     },
     {
+      "blog_name": "青山小站",
+      "title": "2026年12月碎碎念",
+      "published": "28 Dec 2026",
+      "link": "https://blog.yanqingshan.com/247.html",
+      "avatar": "https://blog.yanqingshan.com/favicon.ico"
+    },
+    {
       "blog_name": "云风的 BLOG",
       "title": "数学直觉",
       "published": "27 Dec 2026",
@@ -50,11 +71,11 @@
       "avatar": "https://stephenleng.com/cn/wp-content/uploads/sites/2/2025/01/lake-boat-icon-1-150x150.jpg"
     },
     {
-      "blog_name": "只是玩玩",
-      "title": "记忆锚点",
+      "blog_name": "张洪Heo",
+      "title": "米家伺服扫振电动牙刷Pro上手：以前刷牙还要转一转，现在连转都不用了",
       "published": "25 Dec 2026",
-      "link": "https://1900.live/post-20261225-144018-f5d217ce/",
-      "avatar": "https://1900.live/logo.svg"
+      "link": "https://blog.zhheo.com/p/7dyp842p.html",
+      "avatar": "https://p.zhheo.com/70UxC320590881724049185405.png!cover"
     },
     {
       "blog_name": "阮一峰的网络日志",
@@ -69,13 +90,6 @@
       "published": "22 Dec 2026",
       "link": "https://ihaihe.cn/3773.htm",
       "avatar": "https://ihaihe.cn/wp-content/uploads/2025/03/cropped-favicon-32x32.png"
-    },
-    {
-      "blog_name": "唐巧的博客",
-      "title": "生命的选择 - 读《遥远的救世主》",
-      "published": "12 Dec 2026",
-      "link": "https://blog.devtang.com/2026/12/12/life-choice-distant-savior/",
-      "avatar": "https://blog.devtang.com/assets/favicon.ico"
     },
     {
       "blog_name": "运维咖啡吧",
@@ -104,13 +118,6 @@
       "published": "14 Oct 2026",
       "link": "https://wangpei.net/2026/10/by-gentle-powers/",
       "avatar": "https://i0.wp.com/wangpei.net/wp-content/uploads/2019/06/cropped-wangpei-avatar-120x120-1.jpg?fit=32%2C32\u0026ssl=1"
-    },
-    {
-      "blog_name": "青山小站",
-      "title": "丙午年中秋北京野生动物园半日速通记",
-      "published": "06 Oct 2026",
-      "link": "https://blog.yanqingshan.com/246.html",
-      "avatar": "https://blog.yanqingshan.com/favicon.ico"
     },
     {
       "blog_name": "Homepage on Yihui Xie | 谢益辉",
@@ -155,5 +162,5 @@
       "avatar": "https://blog.fooleap.org/favicon.ico"
     }
   ],
-  "updated": "2027年01月01日 07:57:05"
+  "updated": "2027年01月01日 16:30:54"
 }
